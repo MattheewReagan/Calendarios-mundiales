@@ -1,0 +1,3293 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OpenAI//Calendario Mundial de Gastronomía 365//ES
+CALSCALE:GREGORIAN
+X-WR-CALNAME:🌎🍴 Gastronomía Mundial — Días de Alimentos
+X-WR-CALDESC:Calendario amplio de celebraciones gastronómicas. Incluye observancias oficiales y populares/nacionales; no todas tienen reconocimiento internacional.
+X-WR-TIMEZONE:America/Montevideo
+BEGIN:VEVENT
+UID:food365-1@openai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=1
+SUMMARY:Día de la Resaca — comidas reconfortantes
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-2@openai
+DTSTART;VALUE=DATE:20260102
+DTEND;VALUE=DATE:20260103
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=2
+SUMMARY:Día Mundial del Buffet
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-3@openai
+DTSTART;VALUE=DATE:20260103
+DTEND;VALUE=DATE:20260104
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=3
+SUMMARY:Día del Chocolate con Cerezas
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-4@openai
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260105
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=4
+SUMMARY:Día de los Espaguetis
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-5@openai
+DTSTART;VALUE=DATE:20260105
+DTEND;VALUE=DATE:20260106
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=5
+SUMMARY:Día de la Crema Batida
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-6@openai
+DTSTART;VALUE=DATE:20260106
+DTEND;VALUE=DATE:20260107
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=6
+SUMMARY:Día de los Frijoles
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-7@openai
+DTSTART;VALUE=DATE:20260107
+DTEND;VALUE=DATE:20260108
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=7
+SUMMARY:Día de la Tempura
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-8@openai
+DTSTART;VALUE=DATE:20260108
+DTEND;VALUE=DATE:20260109
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=8
+SUMMARY:Día del Inglés Toffee
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-9@openai
+DTSTART;VALUE=DATE:20260109
+DTEND;VALUE=DATE:20260110
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=9
+SUMMARY:Día del Albaricoque
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-10@openai
+DTSTART;VALUE=DATE:20260110
+DTEND;VALUE=DATE:20260111
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=10
+SUMMARY:Día del Chocolate Amargo
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-11@openai
+DTSTART;VALUE=DATE:20260111
+DTEND;VALUE=DATE:20260112
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=11
+SUMMARY:Día de la Leche
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-12@openai
+DTSTART;VALUE=DATE:20260112
+DTEND;VALUE=DATE:20260113
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=12
+SUMMARY:Día del Curry
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-13@openai
+DTSTART;VALUE=DATE:20260113
+DTEND;VALUE=DATE:20260114
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=13
+SUMMARY:Día del Melocotón Melba
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-14@openai
+DTSTART;VALUE=DATE:20260114
+DTEND;VALUE=DATE:20260115
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=14
+SUMMARY:Día del Hot Dog con Pastrami
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-15@openai
+DTSTART;VALUE=DATE:20260115
+DTEND;VALUE=DATE:20260116
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=15
+SUMMARY:Día de la Cocina Italiana
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-16@openai
+DTSTART;VALUE=DATE:20260116
+DTEND;VALUE=DATE:20260117
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=16
+SUMMARY:Día Internacional de la Comida Picante
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-17@openai
+DTSTART;VALUE=DATE:20260117
+DTEND;VALUE=DATE:20260118
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=17
+SUMMARY:Día del Hot Buttered Rum
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-18@openai
+DTSTART;VALUE=DATE:20260118
+DTEND;VALUE=DATE:20260119
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=18
+SUMMARY:Día del Pato a la Naranja
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-19@openai
+DTSTART;VALUE=DATE:20260119
+DTEND;VALUE=DATE:20260120
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=19
+SUMMARY:Día de las Palomitas de Maíz
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-20@openai
+DTSTART;VALUE=DATE:20260120
+DTEND;VALUE=DATE:20260121
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=20
+SUMMARY:Día de los Amantes del Queso
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-21@openai
+DTSTART;VALUE=DATE:20260121
+DTEND;VALUE=DATE:20260122
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=21
+SUMMARY:Día de la Granola
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-22@openai
+DTSTART;VALUE=DATE:20260122
+DTEND;VALUE=DATE:20260123
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=22
+SUMMARY:Día del Brownie Blondie
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-23@openai
+DTSTART;VALUE=DATE:20260123
+DTEND;VALUE=DATE:20260124
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=23
+SUMMARY:Día de la Tarta
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-24@openai
+DTSTART;VALUE=DATE:20260124
+DTEND;VALUE=DATE:20260125
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=24
+SUMMARY:Día de la Mantequilla de Maní
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-25@openai
+DTSTART;VALUE=DATE:20260125
+DTEND;VALUE=DATE:20260126
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=25
+SUMMARY:Día del Café Irlandés
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-26@openai
+DTSTART;VALUE=DATE:20260126
+DTEND;VALUE=DATE:20260127
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=26
+SUMMARY:Día del Maní
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-27@openai
+DTSTART;VALUE=DATE:20260127
+DTEND;VALUE=DATE:20260128
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=27
+SUMMARY:Día de la Torta de Chocolate
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-28@openai
+DTSTART;VALUE=DATE:20260128
+DTEND;VALUE=DATE:20260129
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=28
+SUMMARY:Día de la Margarita de Arándanos
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-29@openai
+DTSTART;VALUE=DATE:20260129
+DTEND;VALUE=DATE:20260130
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=29
+SUMMARY:Día de los Rompecabezas — pizza
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-30@openai
+DTSTART;VALUE=DATE:20260130
+DTEND;VALUE=DATE:20260131
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=30
+SUMMARY:Día del Croissant
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-31@openai
+DTSTART;VALUE=DATE:20260131
+DTEND;VALUE=DATE:20260201
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=31
+SUMMARY:Día del Chocolate Caliente
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-32@openai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=1
+SUMMARY:Día de la Baked Alaska
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-33@openai
+DTSTART;VALUE=DATE:20260202
+DTEND;VALUE=DATE:20260203
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=2
+SUMMARY:Día de las Crepes
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-34@openai
+DTSTART;VALUE=DATE:20260203
+DTEND;VALUE=DATE:20260204
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=3
+SUMMARY:Día de la Torta de Zanahoria
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-35@openai
+DTSTART;VALUE=DATE:20260204
+DTEND;VALUE=DATE:20260205
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=4
+SUMMARY:Día de la Sopa Casera
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-36@openai
+DTSTART;VALUE=DATE:20260205
+DTEND;VALUE=DATE:20260206
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=5
+SUMMARY:Día de la Nutella
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-37@openai
+DTSTART;VALUE=DATE:20260206
+DTEND;VALUE=DATE:20260207
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=6
+SUMMARY:Día del Yogur Helado
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-38@openai
+DTSTART;VALUE=DATE:20260207
+DTEND;VALUE=DATE:20260208
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=7
+SUMMARY:Día del Fettuccine Alfredo
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-39@openai
+DTSTART;VALUE=DATE:20260208
+DTEND;VALUE=DATE:20260209
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=8
+SUMMARY:Día del Kite — comida tradicional
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-40@openai
+DTSTART;VALUE=DATE:20260209
+DTEND;VALUE=DATE:20260210
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=9
+SUMMARY:Día Mundial de la Pizza
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-41@openai
+DTSTART;VALUE=DATE:20260210
+DTEND;VALUE=DATE:20260211
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=10
+SUMMARY:Día Mundial de las Legumbres
+DESCRIPTION:Observancia oficial/internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-42@openai
+DTSTART;VALUE=DATE:20260211
+DTEND;VALUE=DATE:20260212
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=11
+SUMMARY:Día del Peppermint Patty
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-43@openai
+DTSTART;VALUE=DATE:20260212
+DTEND;VALUE=DATE:20260213
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=12
+SUMMARY:Día del Pudín de Ciruela
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-44@openai
+DTSTART;VALUE=DATE:20260213
+DTEND;VALUE=DATE:20260214
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=13
+SUMMARY:Día del Tortellini
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-45@openai
+DTSTART;VALUE=DATE:20260214
+DTEND;VALUE=DATE:20260215
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=14
+SUMMARY:Día de los Chocolates Rellenos
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-46@openai
+DTSTART;VALUE=DATE:20260215
+DTEND;VALUE=DATE:20260216
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=15
+SUMMARY:Día de la Goma de Mascar
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-47@openai
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260217
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=16
+SUMMARY:Día de la Almendra
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-48@openai
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=17
+SUMMARY:Día del Repollo
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-49@openai
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=18
+SUMMARY:Día de la Bebida de Vino
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-50@openai
+DTSTART;VALUE=DATE:20260219
+DTEND;VALUE=DATE:20260220
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=19
+SUMMARY:Día del Chocolate con Menta
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-51@openai
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260221
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=20
+SUMMARY:Día de las Tartas de Cereza
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-52@openai
+DTSTART;VALUE=DATE:20260221
+DTEND;VALUE=DATE:20260222
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=21
+SUMMARY:Día del Sticky Bun
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-53@openai
+DTSTART;VALUE=DATE:20260222
+DTEND;VALUE=DATE:20260223
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=22
+SUMMARY:Día de la Margarita
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-54@openai
+DTSTART;VALUE=DATE:20260223
+DTEND;VALUE=DATE:20260224
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=23
+SUMMARY:Día del Pan de Banana
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-55@openai
+DTSTART;VALUE=DATE:20260224
+DTEND;VALUE=DATE:20260225
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=24
+SUMMARY:Día del Tortellini de Chocolate
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-56@openai
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=25
+SUMMARY:Día de los Frutos Secos Cubiertos de Chocolate
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-57@openai
+DTSTART;VALUE=DATE:20260226
+DTEND;VALUE=DATE:20260227
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=26
+SUMMARY:Día del Pistacho
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-58@openai
+DTSTART;VALUE=DATE:20260227
+DTEND;VALUE=DATE:20260228
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=27
+SUMMARY:Día de la Fresa
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-59@openai
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=28
+SUMMARY:Día del Soufflé de Chocolate
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-60@openai
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=1
+SUMMARY:Día de la Crema de Cacahuate
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-61@openai
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=2
+SUMMARY:Día de los Plátanos
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-62@openai
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=3
+SUMMARY:Día del Pastel de Carne
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-63@openai
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=4
+SUMMARY:Día de la Tarta de Libra
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-64@openai
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260306
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=5
+SUMMARY:Día del Absinth
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-65@openai
+DTSTART;VALUE=DATE:20260306
+DTEND;VALUE=DATE:20260307
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=6
+SUMMARY:Día de los Alimentos Congelados
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-66@openai
+DTSTART;VALUE=DATE:20260307
+DTEND;VALUE=DATE:20260308
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=7
+SUMMARY:Día del Cereal
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-67@openai
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=8
+SUMMARY:Día del Maní con Chocolate
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-68@openai
+DTSTART;VALUE=DATE:20260309
+DTEND;VALUE=DATE:20260310
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=9
+SUMMARY:Día de las Albóndigas
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-69@openai
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20260311
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=10
+SUMMARY:Día del Ranch Dressing
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-70@openai
+DTSTART;VALUE=DATE:20260311
+DTEND;VALUE=DATE:20260312
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=11
+SUMMARY:Día del Popcorn con Caramelo
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-71@openai
+DTSTART;VALUE=DATE:20260312
+DTEND;VALUE=DATE:20260313
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=12
+SUMMARY:Día del Milky Way
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-72@openai
+DTSTART;VALUE=DATE:20260313
+DTEND;VALUE=DATE:20260314
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=13
+SUMMARY:Día del Pollo Korma
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-73@openai
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20260315
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=14
+SUMMARY:Día de la Patata Frita
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-74@openai
+DTSTART;VALUE=DATE:20260315
+DTEND;VALUE=DATE:20260316
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=15
+SUMMARY:Día del Sándwich de Reuben
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-75@openai
+DTSTART;VALUE=DATE:20260316
+DTEND;VALUE=DATE:20260317
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=16
+SUMMARY:Día de la Alcachofa
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-76@openai
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260318
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=17
+SUMMARY:Día del Irish Stew
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-77@openai
+DTSTART;VALUE=DATE:20260318
+DTEND;VALUE=DATE:20260319
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=18
+SUMMARY:Día de los Sloppy Joes
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-78@openai
+DTSTART;VALUE=DATE:20260319
+DTEND;VALUE=DATE:20260320
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=19
+SUMMARY:Día de la Avena
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-79@openai
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=20
+SUMMARY:Día Mundial de la Harina
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-80@openai
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=21
+SUMMARY:Día Internacional del Tiramisú
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-81@openai
+DTSTART;VALUE=DATE:20260322
+DTEND;VALUE=DATE:20260323
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=22
+SUMMARY:Día del Agua — gastronomía e hidratación
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-82@openai
+DTSTART;VALUE=DATE:20260323
+DTEND;VALUE=DATE:20260324
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=23
+SUMMARY:Día del Chip de Tortilla
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-83@openai
+DTSTART;VALUE=DATE:20260324
+DTEND;VALUE=DATE:20260325
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=24
+SUMMARY:Día del Cóctel
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-84@openai
+DTSTART;VALUE=DATE:20260325
+DTEND;VALUE=DATE:20260326
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=25
+SUMMARY:Día del Waffle
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-85@openai
+DTSTART;VALUE=DATE:20260326
+DTEND;VALUE=DATE:20260327
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=26
+SUMMARY:Día de la Espinaca
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-86@openai
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260328
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=27
+SUMMARY:Día de la Paella
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-87@openai
+DTSTART;VALUE=DATE:20260328
+DTEND;VALUE=DATE:20260329
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=28
+SUMMARY:Día del Black Forest Cake
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-88@openai
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=29
+SUMMARY:Día de los Camarones
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-89@openai
+DTSTART;VALUE=DATE:20260330
+DTEND;VALUE=DATE:20260331
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=30
+SUMMARY:Día de la Tarta de Cheesecake
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-90@openai
+DTSTART;VALUE=DATE:20260331
+DTEND;VALUE=DATE:20260401
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=31
+SUMMARY:Día de la Tarta de Limón
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-91@openai
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=1
+SUMMARY:Día de la Sourdough
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-92@openai
+DTSTART;VALUE=DATE:20260402
+DTEND;VALUE=DATE:20260403
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=2
+SUMMARY:Día de la Mantequilla de Maní y Gelatina
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-93@openai
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=3
+SUMMARY:Día del Chocolate Mousse
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-94@openai
+DTSTART;VALUE=DATE:20260404
+DTEND;VALUE=DATE:20260405
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=4
+SUMMARY:Día de la Vitamina C — alimentos cítricos
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-95@openai
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=5
+SUMMARY:Día de la Caramelización
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-96@openai
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=6
+SUMMARY:Día del Caramelo
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-97@openai
+DTSTART;VALUE=DATE:20260407
+DTEND;VALUE=DATE:20260408
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=7
+SUMMARY:Día Mundial de la Salud — alimentación saludable
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-98@openai
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=8
+SUMMARY:Día de la Empanada
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-99@openai
+DTSTART;VALUE=DATE:20260409
+DTEND;VALUE=DATE:20260410
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=9
+SUMMARY:Día del Gin & Tonic
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-100@openai
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=10
+SUMMARY:Día del Sándwich de Queso
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-101@openai
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=11
+SUMMARY:Día del Queso de Cabra
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-102@openai
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=12
+SUMMARY:Día del Grilled Cheese
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-103@openai
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260414
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=13
+SUMMARY:Día Internacional del Hummus
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-104@openai
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=14
+SUMMARY:Día de la Pecan
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-105@openai
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=15
+SUMMARY:Día del Banana Split
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-106@openai
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=16
+SUMMARY:Día del Huevo Benedict
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-107@openai
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=17
+SUMMARY:Día de la Malbec
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-108@openai
+DTSTART;VALUE=DATE:20260418
+DTEND;VALUE=DATE:20260419
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=18
+SUMMARY:Día del Animal Crackers
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-109@openai
+DTSTART;VALUE=DATE:20260419
+DTEND;VALUE=DATE:20260420
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=19
+SUMMARY:Día del Ajo
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-110@openai
+DTSTART;VALUE=DATE:20260420
+DTEND;VALUE=DATE:20260421
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=20
+SUMMARY:Día de los Anacardos
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-111@openai
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=21
+SUMMARY:Día de los Anacardos
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-112@openai
+DTSTART;VALUE=DATE:20260422
+DTEND;VALUE=DATE:20260423
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=22
+SUMMARY:Día de la Tierra — gastronomía sostenible
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-113@openai
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20260424
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=23
+SUMMARY:Día del Picnic
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-114@openai
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260425
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=24
+SUMMARY:Día del Pigs-in-a-Blanket
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-115@openai
+DTSTART;VALUE=DATE:20260425
+DTEND;VALUE=DATE:20260426
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=25
+SUMMARY:Día del Zucchini Bread
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-116@openai
+DTSTART;VALUE=DATE:20260426
+DTEND;VALUE=DATE:20260427
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=26
+SUMMARY:Día del Pretzel
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-117@openai
+DTSTART;VALUE=DATE:20260427
+DTEND;VALUE=DATE:20260428
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=27
+SUMMARY:Día de la Morcilla
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-118@openai
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=28
+SUMMARY:Día del Blueberry Pie
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-119@openai
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=29
+SUMMARY:Día de los Camarones Scampi
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-120@openai
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=30
+SUMMARY:Día del Bubble Tea
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-121@openai
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=1
+SUMMARY:Día del Chocolate Parfait
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-122@openai
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20260503
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=2
+SUMMARY:Día Mundial del Atún
+DESCRIPTION:Observancia oficial/internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-123@openai
+DTSTART;VALUE=DATE:20260503
+DTEND;VALUE=DATE:20260504
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=3
+SUMMARY:Día del Raspberry Popover
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-124@openai
+DTSTART;VALUE=DATE:20260504
+DTEND;VALUE=DATE:20260505
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=4
+SUMMARY:Día de la Naranja
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-125@openai
+DTSTART;VALUE=DATE:20260505
+DTEND;VALUE=DATE:20260506
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=5
+SUMMARY:Día del Enchilada
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-126@openai
+DTSTART;VALUE=DATE:20260506
+DTEND;VALUE=DATE:20260507
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=6
+SUMMARY:Día de las Bebidas
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-127@openai
+DTSTART;VALUE=DATE:20260507
+DTEND;VALUE=DATE:20260508
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=7
+SUMMARY:Día del Cordero Asado
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-128@openai
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=8
+SUMMARY:Día del Coconut Cream Pie
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-129@openai
+DTSTART;VALUE=DATE:20260509
+DTEND;VALUE=DATE:20260510
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=9
+SUMMARY:Día de la Moscato
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-130@openai
+DTSTART;VALUE=DATE:20260510
+DTEND;VALUE=DATE:20260511
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=10
+SUMMARY:Día de la Quiche Lorraine
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-131@openai
+DTSTART;VALUE=DATE:20260511
+DTEND;VALUE=DATE:20260512
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=11
+SUMMARY:Día del Eat What You Want
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-132@openai
+DTSTART;VALUE=DATE:20260512
+DTEND;VALUE=DATE:20260513
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=12
+SUMMARY:Día del Nutty Fudge
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-133@openai
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=13
+SUMMARY:Día del Hummus
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-134@openai
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260515
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=14
+SUMMARY:Día del Buttermilk Biscuit
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-135@openai
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=15
+SUMMARY:Día del Chocolate Chip
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-136@openai
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260517
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=16
+SUMMARY:Día del Barbecue
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-137@openai
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20260518
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=17
+SUMMARY:Día Mundial de la Repostería
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-138@openai
+DTSTART;VALUE=DATE:20260518
+DTEND;VALUE=DATE:20260519
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=18
+SUMMARY:Día del Soufflé de Queso
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-139@openai
+DTSTART;VALUE=DATE:20260519
+DTEND;VALUE=DATE:20260520
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=19
+SUMMARY:Día del Devil's Food Cake
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-140@openai
+DTSTART;VALUE=DATE:20260520
+DTEND;VALUE=DATE:20260521
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=20
+SUMMARY:Día de la Pizza
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-141@openai
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=21
+SUMMARY:Día Internacional del Té
+DESCRIPTION:Observancia oficial/internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-142@openai
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260523
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=22
+SUMMARY:Día de la Vanilla Pudding
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-143@openai
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260524
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=23
+SUMMARY:Día del Taffy
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-144@openai
+DTSTART;VALUE=DATE:20260524
+DTEND;VALUE=DATE:20260525
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=24
+SUMMARY:Día del Escargot
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-145@openai
+DTSTART;VALUE=DATE:20260525
+DTEND;VALUE=DATE:20260526
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=25
+SUMMARY:Día del Vino
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-146@openai
+DTSTART;VALUE=DATE:20260526
+DTEND;VALUE=DATE:20260527
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=26
+SUMMARY:Día del Cheesecake de Blueberry
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-147@openai
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=27
+SUMMARY:Día de la Fresa
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-148@openai
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260529
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=28
+SUMMARY:Día Mundial de la Hamburguesa
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-149@openai
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260530
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=29
+SUMMARY:Día del Biscuit
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-150@openai
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20260531
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=30
+SUMMARY:Día Internacional de la Papa
+DESCRIPTION:Observancia oficial/internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-151@openai
+DTSTART;VALUE=DATE:20260531
+DTEND;VALUE=DATE:20260601
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=31
+SUMMARY:Día del Macaroon
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-152@openai
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=1
+SUMMARY:Día Mundial de la Leche
+DESCRIPTION:Observancia oficial/internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-153@openai
+DTSTART;VALUE=DATE:20260602
+DTEND;VALUE=DATE:20260603
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=2
+SUMMARY:Día de la Rocky Road
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-154@openai
+DTSTART;VALUE=DATE:20260603
+DTEND;VALUE=DATE:20260604
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=3
+SUMMARY:Día del Egg
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-155@openai
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260605
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=4
+SUMMARY:Día Mundial del Queso
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-156@openai
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260606
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=5
+SUMMARY:Día Mundial del Medio Ambiente — alimentos sostenibles
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-157@openai
+DTSTART;VALUE=DATE:20260606
+DTEND;VALUE=DATE:20260607
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=6
+SUMMARY:Día del Applesauce Cake
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-158@openai
+DTSTART;VALUE=DATE:20260607
+DTEND;VALUE=DATE:20260608
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=7
+SUMMARY:Día Mundial de la Inocuidad de los Alimentos
+DESCRIPTION:Observancia oficial/internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-159@openai
+DTSTART;VALUE=DATE:20260608
+DTEND;VALUE=DATE:20260609
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=8
+SUMMARY:Día del Jelly-Filled Donut
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-160@openai
+DTSTART;VALUE=DATE:20260609
+DTEND;VALUE=DATE:20260610
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=9
+SUMMARY:Día del Strawberry Rhubarb Pie
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-161@openai
+DTSTART;VALUE=DATE:20260610
+DTEND;VALUE=DATE:20260611
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=10
+SUMMARY:Día del Iced Tea
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-162@openai
+DTSTART;VALUE=DATE:20260611
+DTEND;VALUE=DATE:20260612
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=11
+SUMMARY:Día del Corn on the Cob
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-163@openai
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260613
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=12
+SUMMARY:Día del Peanut Butter Cookie
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-164@openai
+DTSTART;VALUE=DATE:20260613
+DTEND;VALUE=DATE:20260614
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=13
+SUMMARY:Día del Cucumber
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-165@openai
+DTSTART;VALUE=DATE:20260614
+DTEND;VALUE=DATE:20260615
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=14
+SUMMARY:Día del Bourbon
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-166@openai
+DTSTART;VALUE=DATE:20260615
+DTEND;VALUE=DATE:20260616
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=15
+SUMMARY:Día de la Langosta
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-167@openai
+DTSTART;VALUE=DATE:20260616
+DTEND;VALUE=DATE:20260617
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=16
+SUMMARY:Día del Fudge
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-168@openai
+DTSTART;VALUE=DATE:20260617
+DTEND;VALUE=DATE:20260618
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=17
+SUMMARY:Día del Apple Strudel
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-169@openai
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20260619
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=18
+SUMMARY:Día de la Gastronomía Sostenible
+DESCRIPTION:Observancia oficial/internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-170@openai
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260620
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=19
+SUMMARY:Día del Martini
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-171@openai
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260621
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=20
+SUMMARY:Día del Aperitivo
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-172@openai
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=21
+SUMMARY:Día Mundial del Sushi
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-173@openai
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260623
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=22
+SUMMARY:Día del Chocolate Eclair
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-174@openai
+DTSTART;VALUE=DATE:20260623
+DTEND;VALUE=DATE:20260624
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=23
+SUMMARY:Día del Pecan Sandie
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-175@openai
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=24
+SUMMARY:Día del Praliné
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-176@openai
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260626
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=25
+SUMMARY:Día de la Fresa
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-177@openai
+DTSTART;VALUE=DATE:20260626
+DTEND;VALUE=DATE:20260627
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=26
+SUMMARY:Día del Chocolate Pudding
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-178@openai
+DTSTART;VALUE=DATE:20260627
+DTEND;VALUE=DATE:20260628
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=27
+SUMMARY:Día del Orange Blossom
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-179@openai
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20260629
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=28
+SUMMARY:Día del Tapioca
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-180@openai
+DTSTART;VALUE=DATE:20260629
+DTEND;VALUE=DATE:20260630
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=29
+SUMMARY:Día de la Waffle
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-181@openai
+DTSTART;VALUE=DATE:20260630
+DTEND;VALUE=DATE:20260701
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=30
+SUMMARY:Día del Soda
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-182@openai
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=1
+SUMMARY:Día Internacional de la Fruta
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-183@openai
+DTSTART;VALUE=DATE:20260702
+DTEND;VALUE=DATE:20260703
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=2
+SUMMARY:Día del Anís
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-184@openai
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260704
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=3
+SUMMARY:Día del Waffle
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-185@openai
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=4
+SUMMARY:Día del Barbecue
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-186@openai
+DTSTART;VALUE=DATE:20260705
+DTEND;VALUE=DATE:20260706
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=5
+SUMMARY:Día del Graham Cracker
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-187@openai
+DTSTART;VALUE=DATE:20260706
+DTEND;VALUE=DATE:20260707
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=6
+SUMMARY:Día del Fried Chicken
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-188@openai
+DTSTART;VALUE=DATE:20260707
+DTEND;VALUE=DATE:20260708
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=7
+SUMMARY:Día Mundial del Chocolate
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-189@openai
+DTSTART;VALUE=DATE:20260708
+DTEND;VALUE=DATE:20260709
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=8
+SUMMARY:Día del Freezer Pop
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-190@openai
+DTSTART;VALUE=DATE:20260709
+DTEND;VALUE=DATE:20260710
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=9
+SUMMARY:Día del Sugar Cookie
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-191@openai
+DTSTART;VALUE=DATE:20260710
+DTEND;VALUE=DATE:20260711
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=10
+SUMMARY:Día de la Piña Colada
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-192@openai
+DTSTART;VALUE=DATE:20260711
+DTEND;VALUE=DATE:20260712
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=11
+SUMMARY:Día del Mojito
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-193@openai
+DTSTART;VALUE=DATE:20260712
+DTEND;VALUE=DATE:20260713
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=12
+SUMMARY:Día del Pecan Pie
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-194@openai
+DTSTART;VALUE=DATE:20260713
+DTEND;VALUE=DATE:20260714
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=13
+SUMMARY:Día Mundial de las Papas Fritas
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-195@openai
+DTSTART;VALUE=DATE:20260714
+DTEND;VALUE=DATE:20260715
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=14
+SUMMARY:Día del Mac and Cheese
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-196@openai
+DTSTART;VALUE=DATE:20260715
+DTEND;VALUE=DATE:20260716
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=15
+SUMMARY:Día del Tapioca Pudding
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-197@openai
+DTSTART;VALUE=DATE:20260716
+DTEND;VALUE=DATE:20260717
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=16
+SUMMARY:Día del Fresh Spinach
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-198@openai
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=17
+SUMMARY:Día Mundial del Helado
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-199@openai
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260719
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=18
+SUMMARY:Día del Caviar
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-200@openai
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=19
+SUMMARY:Día del Daiquiri
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-201@openai
+DTSTART;VALUE=DATE:20260720
+DTEND;VALUE=DATE:20260721
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=20
+SUMMARY:Día del Hot Dog
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-202@openai
+DTSTART;VALUE=DATE:20260721
+DTEND;VALUE=DATE:20260722
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=21
+SUMMARY:Día del Junk Food
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-203@openai
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260723
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=22
+SUMMARY:Día del Mango
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-204@openai
+DTSTART;VALUE=DATE:20260723
+DTEND;VALUE=DATE:20260724
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=23
+SUMMARY:Día del Vanilla Ice Cream
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-205@openai
+DTSTART;VALUE=DATE:20260724
+DTEND;VALUE=DATE:20260725
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=24
+SUMMARY:Día Mundial del Tequila
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-206@openai
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=25
+SUMMARY:Día del Hot Fudge Sundae
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-207@openai
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=26
+SUMMARY:Día del Coffee Milkshake
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-208@openai
+DTSTART;VALUE=DATE:20260727
+DTEND;VALUE=DATE:20260728
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=27
+SUMMARY:Día del Scotch
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-209@openai
+DTSTART;VALUE=DATE:20260728
+DTEND;VALUE=DATE:20260729
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=28
+SUMMARY:Día del Milk Chocolate
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-210@openai
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=29
+SUMMARY:Día Internacional de la Lasaña
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-211@openai
+DTSTART;VALUE=DATE:20260730
+DTEND;VALUE=DATE:20260731
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=30
+SUMMARY:Día Mundial del Cheesecake
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-212@openai
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260801
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=31
+SUMMARY:Día del Avocado
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-213@openai
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=1
+SUMMARY:Día de la IPA
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-214@openai
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=2
+SUMMARY:Día del Ice Cream Sandwich
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-215@openai
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260804
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=3
+SUMMARY:Día de la Sandía
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-216@openai
+DTSTART;VALUE=DATE:20260804
+DTEND;VALUE=DATE:20260805
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=4
+SUMMARY:Día de la Galleta con Chispas de Chocolate
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-217@openai
+DTSTART;VALUE=DATE:20260805
+DTEND;VALUE=DATE:20260806
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=5
+SUMMARY:Día Mundial de la Cerveza
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-218@openai
+DTSTART;VALUE=DATE:20260806
+DTEND;VALUE=DATE:20260807
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=6
+SUMMARY:Día del Root Beer Float
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-219@openai
+DTSTART;VALUE=DATE:20260807
+DTEND;VALUE=DATE:20260808
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=7
+SUMMARY:Día Internacional de la Cerveza
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-220@openai
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=8
+SUMMARY:Día del Zucchini
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-221@openai
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=9
+SUMMARY:Día del Rice Pudding
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-222@openai
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260811
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=10
+SUMMARY:Día del S'more
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-223@openai
+DTSTART;VALUE=DATE:20260811
+DTEND;VALUE=DATE:20260812
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=11
+SUMMARY:Día del Pan de Frambuesa
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-224@openai
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=12
+SUMMARY:Día del Julienne Fries
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-225@openai
+DTSTART;VALUE=DATE:20260813
+DTEND;VALUE=DATE:20260814
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=13
+SUMMARY:Día del Prosecco
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-226@openai
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=14
+SUMMARY:Día del Creamsicle
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-227@openai
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=15
+SUMMARY:Día del Lemon Meringue Pie
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-228@openai
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260817
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=16
+SUMMARY:Día del Rum
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-229@openai
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260818
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=17
+SUMMARY:Día del Baby Food
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-230@openai
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=18
+SUMMARY:Día de la Fajita
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-231@openai
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=19
+SUMMARY:Día de la Papa
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-232@openai
+DTSTART;VALUE=DATE:20260820
+DTEND;VALUE=DATE:20260821
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=20
+SUMMARY:Día de la Lemonade
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-233@openai
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=21
+SUMMARY:Día del Spumoni
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-234@openai
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=22
+SUMMARY:Día de la Leche Vegetal
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-235@openai
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=23
+SUMMARY:Día del Cuban Sandwich
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-236@openai
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260825
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=24
+SUMMARY:Día del Waffle Belga
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-237@openai
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=25
+SUMMARY:Día del Banana Split
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-238@openai
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=26
+SUMMARY:Día del Dog Day — hot dog
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-239@openai
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=27
+SUMMARY:Día Mundial de la Banana
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-240@openai
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=28
+SUMMARY:Día del Cherry Turnover
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-241@openai
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=29
+SUMMARY:Día del Chop Suey
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-242@openai
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=30
+SUMMARY:Día del Marshmallow
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-243@openai
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=31
+SUMMARY:Día del Trail Mix
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-244@openai
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=1
+SUMMARY:Día del Tofu
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-245@openai
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=2
+SUMMARY:Día del Coconut
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-246@openai
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=3
+SUMMARY:Día del Macadamia Nut
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-247@openai
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=4
+SUMMARY:Día del Queso
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-248@openai
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=5
+SUMMARY:Día de la Pizza con Queso
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-249@openai
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=6
+SUMMARY:Día del Coffee Ice Cream
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-250@openai
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=7
+SUMMARY:Día de la Cerveza
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-251@openai
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=8
+SUMMARY:Día del Arepa
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-252@openai
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=9
+SUMMARY:Día Mundial del Hot Dog
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-253@openai
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=10
+SUMMARY:Día del TV Dinner
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-254@openai
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=11
+SUMMARY:Día del Hot Cross Bun
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-255@openai
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=12
+SUMMARY:Día del Chocolate Milkshake
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-256@openai
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=13
+SUMMARY:Día del Chocolate
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-257@openai
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=14
+SUMMARY:Día del Cream-Filled Donut
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-258@openai
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=15
+SUMMARY:Día del Double Cheeseburger
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-259@openai
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=16
+SUMMARY:Día del Guacamole
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-260@openai
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=17
+SUMMARY:Día del Monte Cristo Sandwich
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-261@openai
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=18
+SUMMARY:Día de la Cheeseburger
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-262@openai
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=19
+SUMMARY:Día del Butterscotch Pudding
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-263@openai
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=20
+SUMMARY:Día Mundial del Arroz
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-264@openai
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=21
+SUMMARY:Día del Pecan Cookie
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-265@openai
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=22
+SUMMARY:Día del White Chocolate
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-266@openai
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=23
+SUMMARY:Día del Great American Pot Pie
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-267@openai
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=24
+SUMMARY:Día de la Cherry Pie
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-268@openai
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=25
+SUMMARY:Día de la Langosta
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-269@openai
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=26
+SUMMARY:Día del Dumpling
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-270@openai
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=27
+SUMMARY:Día del Chocolate Milk
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-271@openai
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=28
+SUMMARY:Día de la Cerveza
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-272@openai
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=29
+SUMMARY:Día Internacional de Concienciación sobre la Pérdida y el Desperdicio de Alimentos
+DESCRIPTION:Observancia oficial/internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-273@openai
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=30
+SUMMARY:Día del Hot Mulled Cider
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-274@openai
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=1
+SUMMARY:Día Mundial del Vegetarianismo
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-275@openai
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=2
+SUMMARY:Día del Fried Scallops
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-276@openai
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=3
+SUMMARY:Día del Taco
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-277@openai
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=4
+SUMMARY:Día del Vodka
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-278@openai
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=5
+SUMMARY:Día del Apple Betty
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-279@openai
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=6
+SUMMARY:Día del Noodle
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-280@openai
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=7
+SUMMARY:Día del Frappe
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-281@openai
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=8
+SUMMARY:Día del Pierogi
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-282@openai
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=9
+SUMMARY:Día de la Pizza y la Cerveza
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-283@openai
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=10
+SUMMARY:Día Mundial del Huevo
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-284@openai
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=11
+SUMMARY:Día del Sausage Pizza
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-285@openai
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=12
+SUMMARY:Día del Gumbo
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-286@openai
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=13
+SUMMARY:Día del Yorkshire Pudding
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-287@openai
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=14
+SUMMARY:Día del Dessert
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-288@openai
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=15
+SUMMARY:Día del Mushroom
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-289@openai
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=16
+SUMMARY:Día Mundial del Pan
+DESCRIPTION:Observancia oficial/internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-290@openai
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=17
+SUMMARY:Día del Pasta
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-291@openai
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=18
+SUMMARY:Día del Chocolate Cupcake
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-292@openai
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=19
+SUMMARY:Día del Seafood
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-293@openai
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=20
+SUMMARY:Día Internacional del Chef
+DESCRIPTION:Observancia oficial/internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-294@openai
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=21
+SUMMARY:Día Mundial de la Manzana
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-295@openai
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=22
+SUMMARY:Día del Nut
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-296@openai
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=23
+SUMMARY:Día del Boston Cream Pie
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-297@openai
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=24
+SUMMARY:Día del Food
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-298@openai
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=25
+SUMMARY:Día Mundial de la Pasta
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-299@openai
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=26
+SUMMARY:Día de la Calabaza
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-300@openai
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=27
+SUMMARY:Día de la Potato
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-301@openai
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=28
+SUMMARY:Día del Chocolate
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-302@openai
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=29
+SUMMARY:Día del Oatmeal
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-303@openai
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=30
+SUMMARY:Día del Candy Corn
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-304@openai
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=31
+SUMMARY:Día del Caramelo
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-305@openai
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=1
+SUMMARY:Día Mundial del Veganismo
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-306@openai
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=2
+SUMMARY:Día del Deviled Egg
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-307@openai
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=3
+SUMMARY:Día del Sándwich
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-308@openai
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=4
+SUMMARY:Día del Candy
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-309@openai
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=5
+SUMMARY:Día del Doughnut
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-310@openai
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=6
+SUMMARY:Día del Nachos
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-311@openai
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=7
+SUMMARY:Día del Chocolate
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-312@openai
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=8
+SUMMARY:Día del Cappuccino
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-313@openai
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=9
+SUMMARY:Día del Scrapple
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-314@openai
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=10
+SUMMARY:Día del Vanilla Cupcake
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-315@openai
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=11
+SUMMARY:Día del Brownie
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-316@openai
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=12
+SUMMARY:Día de la Pizza
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-317@openai
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=13
+SUMMARY:Día del Indian Pudding
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-318@openai
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=14
+SUMMARY:Día Mundial de la Diabetes — alimentación
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-319@openai
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=15
+SUMMARY:Día Internacional de la Dieta Mediterránea
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-320@openai
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=16
+SUMMARY:Día de la Comida Rápida
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-321@openai
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=17
+SUMMARY:Día del Baklava
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-322@openai
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=18
+SUMMARY:Día del Vichyssoise
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-323@openai
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=19
+SUMMARY:Día de la Macaroni
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-324@openai
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=20
+SUMMARY:Día del Peanut Butter Fudge
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-325@openai
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=21
+SUMMARY:Día del Gingerbread Cookie
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-326@openai
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=22
+SUMMARY:Día del Cranberry Relish
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-327@openai
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=23
+SUMMARY:Día del Espresso
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-328@openai
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=24
+SUMMARY:Día del Sardine
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-329@openai
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=25
+SUMMARY:Día del Parfait
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-330@openai
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=26
+SUMMARY:Día de la Torta
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-331@openai
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=27
+SUMMARY:Día del Bavarian Cream Pie
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-332@openai
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=28
+SUMMARY:Día del French Toast
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-333@openai
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=29
+SUMMARY:Día del Chocolato
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-334@openai
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=30
+SUMMARY:Día del Mousse
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-335@openai
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=1
+SUMMARY:Día del Pie
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-336@openai
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=2
+SUMMARY:Día del Fritters
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-337@openai
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=3
+SUMMARY:Día del Peppermint Latte
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-338@openai
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=4
+SUMMARY:Día de la Galleta
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-339@openai
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=5
+SUMMARY:Día Mundial del Suelo — agricultura y alimentos
+DESCRIPTION:Observancia oficial/internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-340@openai
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=6
+SUMMARY:Día del Gazpacho
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-341@openai
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=7
+SUMMARY:Día del Cotton Candy
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-342@openai
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=8
+SUMMARY:Día del Brownie
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-343@openai
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=9
+SUMMARY:Día de la Pastelería
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-344@openai
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=10
+SUMMARY:Día del Lager
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-345@openai
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=11
+SUMMARY:Día del Noodle
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-346@openai
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=12
+SUMMARY:Día Mundial del Cacao
+DESCRIPTION:Observancia oficial/internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-347@openai
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=13
+SUMMARY:Día del Ice Cream
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-348@openai
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=14
+SUMMARY:Día del Bouillabaisse
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-349@openai
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=15
+SUMMARY:Día del Cupcake
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-350@openai
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=16
+SUMMARY:Día de Todo Cubierto de Chocolate
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-351@openai
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=17
+SUMMARY:Día del Maple Syrup
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-352@openai
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=18
+SUMMARY:Día del Bake Cookies
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-353@openai
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=19
+SUMMARY:Día del Oatmeal Muffin
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-354@openai
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=20
+SUMMARY:Día de la Sangría
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-355@openai
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=21
+SUMMARY:Día del Hamburger
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-356@openai
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=22
+SUMMARY:Día del Date Nut Bread
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-357@openai
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=23
+SUMMARY:Día del Pfeffernüsse
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-358@openai
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=24
+SUMMARY:Día del Eggnog
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-359@openai
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=25
+SUMMARY:Día del Pumpkin Pie
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-360@openai
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=26
+SUMMARY:Día del Candy Cane
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-361@openai
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=27
+SUMMARY:Día del Fruitcake
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-362@openai
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=28
+SUMMARY:Día del Chocolate Candy
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-363@openai
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=29
+SUMMARY:Día del Pepper Pot
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-364@openai
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=30
+SUMMARY:Día del Bacon
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:food365-365@openai
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=31
+SUMMARY:Día del Champagne
+DESCRIPTION:Celebración gastronómica popular o nacional; no necesariamente oficial a nivel internacional.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

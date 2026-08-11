@@ -1,0 +1,1079 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OpenAI//Calendario Mundial del Arte y la Cultura//ES
+CALSCALE:GREGORIAN
+X-WR-CALNAME:🎨🌎 Arte y Cultura — Días Mundiales
+X-WR-CALDESC:Calendario amplio de arte, literatura, fotografía, cine, teatro, danza, música, arquitectura, diseño, museos, patrimonio, artesanía y cultura. Incluye días oficiales y observancias culturales.
+X-WR-TIMEZONE:America/Montevideo
+BEGIN:VEVENT
+UID:art-2026-1@openai
+DTSTART;VALUE=DATE:20260115
+DTEND;VALUE=DATE:20260116
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=15
+SUMMARY:Día del Arte — celebración cultural
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-2@openai
+DTSTART;VALUE=DATE:20260118
+DTEND;VALUE=DATE:20260119
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=18
+SUMMARY:Día de Winnie-the-Pooh — ilustración y literatura
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-3@openai
+DTSTART;VALUE=DATE:20260125
+DTEND;VALUE=DATE:20260126
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=25
+SUMMARY:Día del Café y el Arte — observancia cultural
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-4@openai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=1
+SUMMARY:Día Mundial de la Lectura en Voz Alta — literatura
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-5@openai
+DTSTART;VALUE=DATE:20260214
+DTEND;VALUE=DATE:20260215
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=14
+SUMMARY:Día de la Fotografía y el Arte Romántico — observancia cultural
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-6@openai
+DTSTART;VALUE=DATE:20260221
+DTEND;VALUE=DATE:20260222
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=21
+SUMMARY:Día Internacional de la Lengua Materna — literatura y cultura
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-7@openai
+DTSTART;VALUE=DATE:20260227
+DTEND;VALUE=DATE:20260228
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=27
+SUMMARY:Día Internacional del Oso Polar — arte de naturaleza
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-8@openai
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=3
+SUMMARY:Día Mundial de la Vida Silvestre — arte y naturaleza
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-9@openai
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=8
+SUMMARY:Día Internacional de la Mujer — arte y cultura
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-10@openai
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=20
+SUMMARY:Día Internacional de la Francofonía — literatura y cultura
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-11@openai
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=21
+SUMMARY:Día Mundial del Títere
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-12@openai
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260328
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=27
+SUMMARY:Día Mundial del Teatro
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-13@openai
+DTSTART;VALUE=DATE:20260402
+DTEND;VALUE=DATE:20260403
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=2
+SUMMARY:Día Internacional del Libro Infantil
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-14@openai
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=15
+SUMMARY:Día Mundial del Arte
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-15@openai
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20260424
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=23
+SUMMARY:Día Mundial del Libro y del Derecho de Autor
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-16@openai
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=29
+SUMMARY:Día Internacional de la Danza
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-17@openai
+DTSTART;VALUE=DATE:20260503
+DTEND;VALUE=DATE:20260504
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=3
+SUMMARY:Día Mundial de la Libertad de Prensa — fotografía y periodismo
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-18@openai
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=15
+SUMMARY:Día Internacional de las Familias — arte y cultura
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-19@openai
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260517
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=16
+SUMMARY:Día Internacional de la Luz — arte, fotografía y ciencia
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-20@openai
+DTSTART;VALUE=DATE:20260518
+DTEND;VALUE=DATE:20260519
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=18
+SUMMARY:Día Internacional de los Museos
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-21@openai
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=21
+SUMMARY:Día Mundial de la Diversidad Cultural para el Diálogo y el Desarrollo
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-22@openai
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260530
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=29
+SUMMARY:Día Internacional del Personal de Paz — fotografía y arte documental
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-23@openai
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=1
+SUMMARY:Día Mundial de las Madres y los Padres — cultura
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-24@openai
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260606
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=5
+SUMMARY:Día Mundial del Medio Ambiente — arte ambiental
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-25@openai
+DTSTART;VALUE=DATE:20260608
+DTEND;VALUE=DATE:20260609
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=8
+SUMMARY:Día Mundial de los Océanos — arte y fotografía submarina
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-26@openai
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=21
+SUMMARY:Día Internacional del Yoga — danza y artes corporales
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-27@openai
+DTSTART;VALUE=DATE:20260627
+DTEND;VALUE=DATE:20260628
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=27
+SUMMARY:Día Internacional de las Personas Sordociegas — comunicación y arte
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-28@openai
+DTSTART;VALUE=DATE:20260630
+DTEND;VALUE=DATE:20260701
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=30
+SUMMARY:Día Internacional de los Asteroides — arte y ciencia
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-29@openai
+DTSTART;VALUE=DATE:20260707
+DTEND;VALUE=DATE:20260708
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=7
+SUMMARY:Día Mundial del Cacao — arte culinario
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-30@openai
+DTSTART;VALUE=DATE:20260715
+DTEND;VALUE=DATE:20260716
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=15
+SUMMARY:Día Mundial de las Habilidades de la Juventud — artes y oficios
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-31@openai
+DTSTART;VALUE=DATE:20260720
+DTEND;VALUE=DATE:20260721
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=20
+SUMMARY:Día Mundial del Ajedrez — arte y diseño
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-32@openai
+DTSTART;VALUE=DATE:20260730
+DTEND;VALUE=DATE:20260731
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=30
+SUMMARY:Día Internacional de la Amistad — arte y cultura
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-33@openai
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=9
+SUMMARY:Día Internacional de los Pueblos Indígenas — arte y patrimonio
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-34@openai
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=12
+SUMMARY:Día Internacional de la Juventud — artes
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-35@openai
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=19
+SUMMARY:Día Mundial de la Fotografía
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-36@openai
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=21
+SUMMARY:Día Mundial de la Moda — diseño
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-37@openai
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=23
+SUMMARY:Día Internacional del Recuerdo de la Trata de Esclavos y de su Abolición — memoria y arte
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-38@openai
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=26
+SUMMARY:Día Internacional del Perro — ilustración y fotografía
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-39@openai
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=5
+SUMMARY:Día Internacional de la Beneficencia — arte social
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-40@openai
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=8
+SUMMARY:Día Internacional de la Alfabetización — literatura
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-41@openai
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=15
+SUMMARY:Día Internacional de la Democracia — arte y cultura
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-42@openai
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=21
+SUMMARY:Día Internacional de la Paz — arte y cultura
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-43@openai
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=23
+SUMMARY:Día Internacional de las Lenguas de Señas — artes escénicas
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-44@openai
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=27
+SUMMARY:Día Mundial del Turismo — patrimonio y arte
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-45@openai
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=28
+SUMMARY:Día Internacional del Acceso Universal a la Información — periodismo
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-46@openai
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=30
+SUMMARY:Día Internacional de la Traducción — literatura
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-47@openai
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=1
+SUMMARY:Día Internacional de las Personas Mayores — arte y cultura
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-48@openai
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=4
+SUMMARY:Día Mundial de los Animales — arte y fotografía
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-49@openai
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=5
+SUMMARY:Día Mundial de los Docentes — educación artística
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-50@openai
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=10
+SUMMARY:Día Mundial de la Salud Mental — arte y creatividad
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-51@openai
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=11
+SUMMARY:Día Internacional de la Niña — arte y educación
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-52@openai
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=15
+SUMMARY:Día Internacional de las Mujeres Rurales — arte y patrimonio
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-53@openai
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=17
+SUMMARY:Día Internacional para la Erradicación de la Pobreza — arte social
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-54@openai
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=24
+SUMMARY:Día de las Naciones Unidas — cultura y arte
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-55@openai
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=27
+SUMMARY:Día Mundial del Patrimonio Audiovisual
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-56@openai
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=31
+SUMMARY:Halloween — arte, disfraces e ilustración
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-57@openai
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=3
+SUMMARY:Día Mundial del Arte Digital — observancia artística
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-58@openai
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=5
+SUMMARY:Día Mundial del Idioma Romaní — literatura y cultura
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-59@openai
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=13
+SUMMARY:Día Mundial de la Bondad — arte social
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-60@openai
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=16
+SUMMARY:Día Internacional de la Tolerancia — arte y cultura
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-61@openai
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=19
+SUMMARY:Día Mundial de la Filosofía — pensamiento y arte
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-62@openai
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=20
+SUMMARY:Día Mundial de la Infancia — literatura y arte infantil
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-63@openai
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=21
+SUMMARY:Día Mundial de la Televisión — audiovisual
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-64@openai
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=25
+SUMMARY:Día Internacional de la Eliminación de la Violencia contra la Mujer — arte social
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-65@openai
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=29
+SUMMARY:Día Internacional de Solidaridad con el Pueblo Palestino — arte y cultura
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-66@openai
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=3
+SUMMARY:Día Internacional de las Personas con Discapacidad — arte inclusivo
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-67@openai
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=5
+SUMMARY:Día Internacional del Voluntariado — arte comunitario
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-68@openai
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=10
+SUMMARY:Día de los Derechos Humanos — arte y cultura
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-69@openai
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=18
+SUMMARY:Día Mundial de la Lengua Árabe — literatura y arte
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-70@openai
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=20
+SUMMARY:Día Internacional de la Solidaridad Humana — arte social
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-71@openai
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=27
+SUMMARY:Día Internacional de Preparación ante Epidemias — arte y comunicación
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-72@openai
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260105
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=4
+SUMMARY:Día Mundial del Braille — tipografía y arte accesible
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-73@openai
+DTSTART;VALUE=DATE:20260109
+DTEND;VALUE=DATE:20260110
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=9
+SUMMARY:Día de la Electricidad Estática — arte y experimentación
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-74@openai
+DTSTART;VALUE=DATE:20260205
+DTEND;VALUE=DATE:20260206
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=5
+SUMMARY:Día Mundial del Cine — observancia cultural
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-75@openai
+DTSTART;VALUE=DATE:20260213
+DTEND;VALUE=DATE:20260214
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=13
+SUMMARY:Día Mundial de la Radio
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-76@openai
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=17
+SUMMARY:Día Mundial de la Antropología — arte y patrimonio
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-77@openai
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260221
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=20
+SUMMARY:Día Mundial de la Justicia Social — arte social
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-78@openai
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=28
+SUMMARY:Día del Cine Independiente — observancia cultural
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-79@openai
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=1
+SUMMARY:Día Mundial de la Música — observancia cultural
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-80@openai
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=4
+SUMMARY:Día Mundial de la Ingeniería — diseño y creatividad
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-81@openai
+DTSTART;VALUE=DATE:20260313
+DTEND;VALUE=DATE:20260314
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=13
+SUMMARY:Día Mundial del Arte del Piano — observancia musical
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-82@openai
+DTSTART;VALUE=DATE:20260315
+DTEND;VALUE=DATE:20260316
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=15
+SUMMARY:Día Mundial de los Derechos del Consumidor — diseño
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-83@openai
+DTSTART;VALUE=DATE:20260322
+DTEND;VALUE=DATE:20260323
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=22
+SUMMARY:Día Mundial del Agua — fotografía y arte ambiental
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-84@openai
+DTSTART;VALUE=DATE:20260404
+DTEND;VALUE=DATE:20260405
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=4
+SUMMARY:Día Internacional de Sensibilización sobre las Minas — arte documental
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-85@openai
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=6
+SUMMARY:Día Internacional del Deporte para el Desarrollo y la Paz — danza y arte
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-86@openai
+DTSTART;VALUE=DATE:20260425
+DTEND;VALUE=DATE:20260426
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=25
+SUMMARY:Día Mundial del ADN — arte científico
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-87@openai
+DTSTART;VALUE=DATE:20260426
+DTEND;VALUE=DATE:20260427
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=26
+SUMMARY:Día Mundial de la Propiedad Intelectual — creatividad
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-88@openai
+DTSTART;VALUE=DATE:20260505
+DTEND;VALUE=DATE:20260506
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=5
+SUMMARY:Día Mundial de la Lengua Portuguesa — literatura
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-89@openai
+DTSTART;VALUE=DATE:20260509
+DTEND;VALUE=DATE:20260510
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=9
+SUMMARY:Día de Europa — cultura y arte
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-90@openai
+DTSTART;VALUE=DATE:20260512
+DTEND;VALUE=DATE:20260513
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=12
+SUMMARY:Día Internacional de la Enfermería — ilustración científica
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-91@openai
+DTSTART;VALUE=DATE:20260603
+DTEND;VALUE=DATE:20260604
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=3
+SUMMARY:Día Mundial de la Bicicleta — diseño
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-92@openai
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20260619
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=18
+SUMMARY:Día Internacional del Sushi — arte culinario
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-93@openai
+DTSTART;VALUE=DATE:20260623
+DTEND;VALUE=DATE:20260624
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=23
+SUMMARY:Día Internacional de las Viudas — arte social
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-94@openai
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260626
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=25
+SUMMARY:Día de la Gente de Mar — fotografía y arte
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-95@openai
+DTSTART;VALUE=DATE:20260711
+DTEND;VALUE=DATE:20260712
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=11
+SUMMARY:Día Mundial de la Población — arte y sociedad
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-96@openai
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260719
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=18
+SUMMARY:Día Internacional de Nelson Mandela — arte y cultura
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-97@openai
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=25
+SUMMARY:Día Mundial para la Prevención de los Ahogamientos — fotografía y comunicación
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-98@openai
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=1
+SUMMARY:Día Mundial de la Alegría — arte y creatividad
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-99@openai
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=8
+SUMMARY:Día Mundial del Gato — ilustración y fotografía
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-100@openai
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260811
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=10
+SUMMARY:Día Mundial del León — arte de naturaleza
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-101@openai
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260818
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=17
+SUMMARY:Día Mundial del Fotógrafo — observancia profesional
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-102@openai
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=22
+SUMMARY:Día Mundial del Folklore
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-103@openai
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=31
+SUMMARY:Día Internacional de la Conciencia sobre la Sobredosis — arte social
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-104@openai
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=7
+SUMMARY:Día Internacional del Aire Limpio — arte ambiental
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-105@openai
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=13
+SUMMARY:Día Internacional del Chocolate — arte culinario
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-106@openai
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=19
+SUMMARY:Día Mundial del Hablar como Pirata — cultura popular
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-107@openai
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=25
+SUMMARY:Día Mundial del Sueño — arte y creatividad
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-108@openai
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=6
+SUMMARY:Día Mundial de la Arquitectura — observancia cultural
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-109@openai
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=20
+SUMMARY:Día Internacional del Chef — arte culinario
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-110@openai
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=4
+SUMMARY:Día Mundial de la Radio — audiovisual
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-111@openai
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=7
+SUMMARY:Día Internacional de la Física Médica — arte científico
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-112@openai
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=11
+SUMMARY:Día de los Solteros — cultura popular
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-113@openai
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=14
+SUMMARY:Día Mundial de la Fotografía Callejera — observancia artística
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-114@openai
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=18
+SUMMARY:Día Mundial de la Filosofía — arte y pensamiento
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-115@openai
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=1
+SUMMARY:Día Mundial del Arte de los Pueblos — observancia cultural
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-116@openai
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=4
+SUMMARY:Día Mundial del Cine — observancia cultural
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-117@openai
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=11
+SUMMARY:Día Internacional de las Montañas — fotografía y paisaje
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-118@openai
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=15
+SUMMARY:Día Mundial del Té — arte culinario
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:art-2026-119@openai
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=21
+SUMMARY:Solsticio de diciembre — arte, patrimonio y cultura
+DESCRIPTION:Día/observancia cultural, artística o internacional. Algunas fechas son oficiales y otras son celebraciones profesionales o populares; no todas tienen reconocimiento de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

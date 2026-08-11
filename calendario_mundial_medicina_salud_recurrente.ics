@@ -1,0 +1,899 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OpenAI//Calendario Mundial de Medicina y Salud//ES
+CALSCALE:GREGORIAN
+X-WR-CALNAME:🩺🌎 Medicina y Salud — Días Mundiales
+X-WR-CALDESC:Calendario amplio de días internacionales, mundiales y observancias médicas y de salud. Incluye salud pública, especialidades, prevención, enfermedades, profesionales y bienestar.
+X-WR-TIMEZONE:America/Montevideo
+BEGIN:VEVENT
+UID:medical-2026-1@openai
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260105
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=4
+SUMMARY:Día Mundial del Braille
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-2@openai
+DTSTART;VALUE=DATE:20260124
+DTEND;VALUE=DATE:20260125
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=24
+SUMMARY:Día Internacional de la Educación — educación sanitaria
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-3@openai
+DTSTART;VALUE=DATE:20260125
+DTEND;VALUE=DATE:20260126
+RRULE:FREQ=YEARLY;BYMONTH=1;BYMONTHDAY=25
+SUMMARY:Día Mundial contra la Lepra — última semana de enero, observancia
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-4@openai
+DTSTART;VALUE=DATE:20260204
+DTEND;VALUE=DATE:20260205
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=4
+SUMMARY:Día Mundial contra el Cáncer
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-5@openai
+DTSTART;VALUE=DATE:20260206
+DTEND;VALUE=DATE:20260207
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=6
+SUMMARY:Día Internacional de Tolerancia Cero con la Mutilación Genital Femenina
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-6@openai
+DTSTART;VALUE=DATE:20260210
+DTEND;VALUE=DATE:20260211
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=10
+SUMMARY:Día Mundial de las Legumbres — nutrición
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-7@openai
+DTSTART;VALUE=DATE:20260211
+DTEND;VALUE=DATE:20260212
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=11
+SUMMARY:Día Internacional de la Mujer y la Niña en la Ciencia
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-8@openai
+DTSTART;VALUE=DATE:20260215
+DTEND;VALUE=DATE:20260216
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=15
+SUMMARY:Día Internacional del Cáncer Infantil
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-9@openai
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+RRULE:FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=28
+SUMMARY:Día Mundial de las Enfermedades Raras
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-10@openai
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=3
+SUMMARY:Día Mundial de la Audición
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-11@openai
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=4
+SUMMARY:Día Mundial de la Obesidad
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-12@openai
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=8
+SUMMARY:Día Internacional de la Mujer
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-13@openai
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20260311
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=10
+SUMMARY:Día Mundial del Riñón — segundo jueves de marzo, fecha variable; referencia anual
+DESCRIPTION:La fecha del Día Mundial del Riñón cambia cada año (segundo jueves de marzo). Este evento fijo sirve como recordatorio para consultar la fecha oficial anual.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-14@openai
+DTSTART;VALUE=DATE:20260312
+DTEND;VALUE=DATE:20260313
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=12
+SUMMARY:Día Mundial del Glaucoma
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-15@openai
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=20
+SUMMARY:Día Mundial de la Salud Bucodental
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-16@openai
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=21
+SUMMARY:Día Mundial del Síndrome de Down
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-17@openai
+DTSTART;VALUE=DATE:20260322
+DTEND;VALUE=DATE:20260323
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=22
+SUMMARY:Día Mundial del Agua
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-18@openai
+DTSTART;VALUE=DATE:20260324
+DTEND;VALUE=DATE:20260325
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=24
+SUMMARY:Día Mundial de la Tuberculosis
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-19@openai
+DTSTART;VALUE=DATE:20260326
+DTEND;VALUE=DATE:20260327
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=26
+SUMMARY:Día Mundial de la Epilepsia — Purple Day
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-20@openai
+DTSTART;VALUE=DATE:20260330
+DTEND;VALUE=DATE:20260331
+RRULE:FREQ=YEARLY;BYMONTH=3;BYMONTHDAY=30
+SUMMARY:Día Mundial del Trastorno Bipolar
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-21@openai
+DTSTART;VALUE=DATE:20260402
+DTEND;VALUE=DATE:20260403
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=2
+SUMMARY:Día Mundial de Concienciación sobre el Autismo
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-22@openai
+DTSTART;VALUE=DATE:20260407
+DTEND;VALUE=DATE:20260408
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=7
+SUMMARY:Día Mundial de la Salud
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-23@openai
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=11
+SUMMARY:Día Mundial del Parkinson
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-24@openai
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=14
+SUMMARY:Día Mundial de la Enfermedad de Chagas
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-25@openai
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=17
+SUMMARY:Día Mundial de la Hemofilia
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-26@openai
+DTSTART;VALUE=DATE:20260419
+DTEND;VALUE=DATE:20260420
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=19
+SUMMARY:Día Mundial del Hígado
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-27@openai
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20260424
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=23
+SUMMARY:Día Mundial del Libro y del Derecho de Autor — educación sanitaria
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-28@openai
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260425
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=24
+SUMMARY:Semana Mundial de la Inmunización — comienzo habitual
+DESCRIPTION:La Semana Mundial de la Inmunización suele celebrarse del 24 al 30 de abril.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-29@openai
+DTSTART;VALUE=DATE:20260425
+DTEND;VALUE=DATE:20260426
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=25
+SUMMARY:Día Mundial del Paludismo
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-30@openai
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=28
+SUMMARY:Día Mundial de la Seguridad y Salud en el Trabajo
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-31@openai
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+RRULE:FREQ=YEARLY;BYMONTH=4;BYMONTHDAY=29
+SUMMARY:Día Mundial de la Inmunología
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-32@openai
+DTSTART;VALUE=DATE:20260505
+DTEND;VALUE=DATE:20260506
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=5
+SUMMARY:Día Mundial de la Higiene de Manos
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-33@openai
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=8
+SUMMARY:Día Mundial de la Talasemia
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-34@openai
+DTSTART;VALUE=DATE:20260510
+DTEND;VALUE=DATE:20260511
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=10
+SUMMARY:Día Mundial del Lupus
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-35@openai
+DTSTART;VALUE=DATE:20260512
+DTEND;VALUE=DATE:20260513
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=12
+SUMMARY:Día Internacional de la Enfermería
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-36@openai
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20260518
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=17
+SUMMARY:Día Mundial de la Hipertensión
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-37@openai
+DTSTART;VALUE=DATE:20260519
+DTEND;VALUE=DATE:20260520
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=19
+SUMMARY:Día Mundial de la Enfermedad Inflamatoria Intestinal
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-38@openai
+DTSTART;VALUE=DATE:20260520
+DTEND;VALUE=DATE:20260521
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=20
+SUMMARY:Día Internacional de los Ensayos Clínicos
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-39@openai
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260524
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=23
+SUMMARY:Día Mundial de la Melanoma — prevención del cáncer de piel
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-40@openai
+DTSTART;VALUE=DATE:20260525
+DTEND;VALUE=DATE:20260526
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=25
+SUMMARY:Día Mundial de la Tiroides
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-41@openai
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260529
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=28
+SUMMARY:Día de Acción por la Salud de las Mujeres
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-42@openai
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20260531
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=30
+SUMMARY:Día Mundial de la Esclerosis Múltiple — último miércoles de mayo, fecha variable
+DESCRIPTION:El Día Mundial de la Esclerosis Múltiple se celebra el último miércoles de mayo; la fecha cambia cada año.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-43@openai
+DTSTART;VALUE=DATE:20260531
+DTEND;VALUE=DATE:20260601
+RRULE:FREQ=YEARLY;BYMONTH=5;BYMONTHDAY=31
+SUMMARY:Día Mundial Sin Tabaco
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-44@openai
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260606
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=5
+SUMMARY:Día Mundial del Medio Ambiente — salud ambiental
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-45@openai
+DTSTART;VALUE=DATE:20260607
+DTEND;VALUE=DATE:20260608
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=7
+SUMMARY:Día Mundial de la Inocuidad de los Alimentos
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-46@openai
+DTSTART;VALUE=DATE:20260608
+DTEND;VALUE=DATE:20260609
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=8
+SUMMARY:Día Mundial del Tumor Cerebral
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-47@openai
+DTSTART;VALUE=DATE:20260614
+DTEND;VALUE=DATE:20260615
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=14
+SUMMARY:Día Mundial del Donante de Sangre
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-48@openai
+DTSTART;VALUE=DATE:20260615
+DTEND;VALUE=DATE:20260616
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=15
+SUMMARY:Día Mundial de Toma de Conciencia del Abuso y Maltrato en la Vejez
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-49@openai
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=21
+SUMMARY:Día Internacional del Yoga — salud y bienestar
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-50@openai
+DTSTART;VALUE=DATE:20260626
+DTEND;VALUE=DATE:20260627
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=26
+SUMMARY:Día Internacional contra el Uso Indebido y el Tráfico Ilícito de Drogas
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-51@openai
+DTSTART;VALUE=DATE:20260630
+DTEND;VALUE=DATE:20260701
+RRULE:FREQ=YEARLY;BYMONTH=6;BYMONTHDAY=30
+SUMMARY:Día Internacional del Parlamentarismo — salud pública
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-52@openai
+DTSTART;VALUE=DATE:20260724
+DTEND;VALUE=DATE:20260725
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=24
+SUMMARY:Día Mundial del Autocuidado
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-53@openai
+DTSTART;VALUE=DATE:20260728
+DTEND;VALUE=DATE:20260729
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=28
+SUMMARY:Día Mundial contra la Hepatitis
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-54@openai
+DTSTART;VALUE=DATE:20260730
+DTEND;VALUE=DATE:20260731
+RRULE:FREQ=YEARLY;BYMONTH=7;BYMONTHDAY=30
+SUMMARY:Día Mundial contra la Trata — prevención y salud
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-55@openai
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=1
+SUMMARY:Semana Mundial de la Lactancia Materna — comienzo
+DESCRIPTION:La Semana Mundial de la Lactancia Materna se celebra habitualmente del 1 al 7 de agosto.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-56@openai
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260811
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=10
+SUMMARY:Día Mundial del León — zoonosis/ecosalud, observancia secundaria
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-57@openai
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=19
+SUMMARY:Día Mundial de la Fotografía Médica — observancia profesional
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-58@openai
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+RRULE:FREQ=YEARLY;BYMONTH=8;BYMONTHDAY=31
+SUMMARY:Día Internacional de Conciencia sobre la Sobredosis
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-59@openai
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=4
+SUMMARY:Día Mundial de la Salud Sexual
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-60@openai
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=8
+SUMMARY:Día Mundial de la Fisioterapia
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-61@openai
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=10
+SUMMARY:Día Mundial para la Prevención del Suicidio
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-62@openai
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=12
+SUMMARY:Día de las Naciones Unidas para la Cooperación Sur-Sur — salud global
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-63@openai
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=17
+SUMMARY:Día Mundial de la Seguridad del Paciente
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-64@openai
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=21
+SUMMARY:Día Mundial del Alzheimer
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-65@openai
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=22
+SUMMARY:Día Mundial de la Leucemia Mieloide Crónica
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-66@openai
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=23
+SUMMARY:Día Internacional de las Lenguas de Señas — comunicación sanitaria
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-67@openai
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=25
+SUMMARY:Día Mundial del Farmacéutico
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-68@openai
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=28
+SUMMARY:Día Mundial contra la Rabia
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-69@openai
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+RRULE:FREQ=YEARLY;BYMONTH=9;BYMONTHDAY=29
+SUMMARY:Día Mundial del Corazón
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-70@openai
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=1
+SUMMARY:Día Internacional de las Personas Mayores
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-71@openai
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=2
+SUMMARY:Día Mundial de la Parálisis Cerebral
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-72@openai
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=5
+SUMMARY:Día Mundial de los Docentes — educación sanitaria
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-73@openai
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=10
+SUMMARY:Día Mundial de la Salud Mental
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-74@openai
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=12
+SUMMARY:Día Mundial de la Artritis
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-75@openai
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=15
+SUMMARY:Día Mundial del Lavado de Manos
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-76@openai
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=16
+SUMMARY:Día Mundial de la Alimentación — nutrición
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-77@openai
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=17
+SUMMARY:Día Mundial contra el Dolor
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-78@openai
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=18
+SUMMARY:Día Mundial de la Menopausia
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-79@openai
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=19
+SUMMARY:Día Mundial de Lucha contra el Cáncer de Mama
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-80@openai
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=20
+SUMMARY:Día Mundial de la Osteoporosis
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-81@openai
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=24
+SUMMARY:Día Mundial contra la Poliomielitis
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-82@openai
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=29
+SUMMARY:Día Mundial del Ictus
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-83@openai
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+RRULE:FREQ=YEARLY;BYMONTH=10;BYMONTHDAY=30
+SUMMARY:Día Mundial del Trastorno de Déficit de Atención e Hiperactividad — observancia
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-84@openai
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=8
+SUMMARY:Día Mundial de la Radiología
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-85@openai
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=10
+SUMMARY:Día Mundial de la Inmunología — observancia profesional
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-86@openai
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=12
+SUMMARY:Día Mundial contra la Neumonía
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-87@openai
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=14
+SUMMARY:Día Mundial de la Diabetes
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-88@openai
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=15
+SUMMARY:Día Mundial de la Prematuridad
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-89@openai
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=17
+SUMMARY:Día Mundial para la Eliminación del Cáncer de Cuello Uterino
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-90@openai
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=18
+SUMMARY:Día Europeo para el Uso Prudente de los Antibióticos — referencia internacional
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-91@openai
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=19
+SUMMARY:Día Mundial del Retrete — saneamiento y salud
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-92@openai
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=20
+SUMMARY:Día Mundial de la Infancia
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-93@openai
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+RRULE:FREQ=YEARLY;BYMONTH=11;BYMONTHDAY=25
+SUMMARY:Día Internacional de la Eliminación de la Violencia contra la Mujer — salud
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-94@openai
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=1
+SUMMARY:Día Mundial del Sida
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-95@openai
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=3
+SUMMARY:Día Internacional de las Personas con Discapacidad
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-96@openai
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=5
+SUMMARY:Día Mundial del Suelo — salud ambiental
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-97@openai
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=10
+SUMMARY:Día de los Derechos Humanos — derecho a la salud
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-98@openai
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=12
+SUMMARY:Día de la Cobertura Sanitaria Universal
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-2026-99@openai
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=27
+SUMMARY:Día Internacional de Preparación ante Epidemias
+DESCRIPTION:Observancia internacional, mundial, profesional o de salud pública; algunas fechas no son días oficiales de la ONU.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
